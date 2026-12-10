@@ -1,0 +1,13 @@
+/* 红蛋页：电脑样机 */
+.hd-stage{display:grid;gap:22px;margin-top:26px}
+@media(min-width:820px){.hd-stage{grid-template-columns:1fr 1fr}}
+.mac{margin:0 auto;width:min(86vw,520px)}
+.mac .lid{padding:8px 8px 12px;border-radius:14px 14px 4px 4px;background:linear-gradient(#1a2030,#0d111b);
+  border:1px solid rgba(214,228,255,.22);box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 40px rgba(150,172,214,.08)}
+.mac .lid::before{content:"";display:block;width:6px;height:6px;margin:0 auto 6px;border-radius:50%;background:rgba(214,228,255,.25)}
+.mac video{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;background:#e4e7ec}
+.mac .base{height:10px;margin:0 -4%;border-radius:0 0 12px 12px;background:linear-gradient(#2a3142,#141924);
+  border:1px solid rgba(214,228,255,.18);border-top:none}
+.mac .base::after{content:"";display:block;width:16%;height:4px;margin:0 auto;border-radius:0 0 6px 6px;background:rgba(0,0,0,.45)}
+.hd-stage .cap{margin-top:12px;text-align:center}
+.hd-note{margin-top:14px;text-align:center;font-size:11px;letter-spacing:.2em;opacity:.45}

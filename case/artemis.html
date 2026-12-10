@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Artemis · AI 个人管理系统 · LUNA</title>
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+<main class="page">
+  <header class="bar" style="--i:0">
+    <a class="mark" href="../index.html#w=0">LUNA<span>Portfolio</span></a>
+    <div class="no"><i>№ 01 / 04</i><br>CASE STUDY</div>
+  </header>
+
+  <section class="hero" style="--i:1">
+    <svg class="glyph" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="rgba(150,172,214,.16)"/><path d="M32,6A26,26 0 0 1 32,58A8.03,26 0 0 0 32,6Z" fill="#eef3fc"/><circle cx="32" cy="32" r="26" fill="none" stroke="rgba(214,228,255,.55)" stroke-width="1"/></svg>
+    <div class="phase">№ 01 / 04 · <em>上弦月</em></div>
+    <h1>Artemis</h1>
+    <div class="meta">AI 个人管理系统 · 个人项目 · 2026</div>
+    <div class="rule"></div>
+  </section>
+
+  <section style="--i:2">
+    <div class="duo">
+      <div class="stage">
+        <div class="phone sm"><div class="screen">
+          <video src="media/hero-tour.mp4" poster="media/hero-tour.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Artemis 开屏动画、主界面与功能入口演示"></video>
+        </div></div>
+        <div class="cap">开屏 → 主界面 · 功能一览</div>
+      </div>
+      <div class="stage">
+        <div class="phone sm"><div class="screen">
+          <video src="media/hero-chat.mp4" poster="media/hero-chat.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Artemis 聊天界面演示"></video>
+        </div></div>
+        <div class="cap">聊天</div>
+      </div>
+    </div>
+    <div class="note">界面演示 · 内容为示意数据</div>
+  </section>
+
+  <section class="card" style="--i:3">
+    <div class="eyebrow"><span>01</span><em>Users &amp; Problem</em></div>
+    <h2>目标用户与核心问题</h2>
+    <p class="lede">重度使用 AI 的人，缺的不是更聪明的模型，而是一个记得住、接得上的地方。</p>
+    <dl class="rows">
+      <dt>目标用户</dt><dd>把 AI 当作日常工具的<strong>重度用户</strong>：学习和生活都离不开它，每天长时间、多场景地使用。</dd>
+      <dt>痛点一</dt><dd>官方 AI 客户端在长对话中会<strong>强制压缩上下文</strong>，记忆也无法跨窗口延续。每开一个新窗口，都要把背景重新交代一遍。</dd>
+      <dt>痛点二</dt><dd>AI 本可以帮忙管理生活与截止日期，但数据只有在用户<strong>主动告知</strong>时才存在，没有一条连续的记录线，也就谈不上主动管理。</dd>
+      <dt>目标</dt><dd>做一个专门服务于我的学习与生活的个人空间，覆盖六个模块：</dd>
+    </dl>
+    <ul class="chips"><li>饮食</li><li>健康</li><li>自我提升</li><li>阅读学习</li><li>作息管理</li><li>情感支持</li></ul>
+  </section>
+
+  <section class="card" style="--i:4">
+    <div class="eyebrow"><span>02</span><em>Role &amp; Scope</em></div>
+    <h2>我的角色与边界</h2>
+    <dl class="rows">
+      <dt>我的角色</dt><dd>唯一负责人。独立完成产品规划、需求拆解与优先级排序、功能设计、提示词与行为规则设计，以及测试与迭代。</dd>
+      <dt>边界</dt><dd>代码实现借助 AI 编程工具（Claude Code）完成；系统部署在云服务器上，供自己长期日常使用。我负责定义做什么、先做什么、做到什么程度算好，并逐项验收。</dd>
+    </dl>
+  </section>
+
+  <section class="card" style="--i:5">
+    <div class="eyebrow"><span>03</span><em>Decisions &amp; Trade-offs</em></div>
+    <h2>关键决策与取舍</h2>
+    <ol class="decisions">
+      <li class="demo">
+        <dl><dt>决策</dt><dd><strong>自建分层记忆库。</strong>对话原文、提炼记忆、每日流水分层存储，每晚自动整理归并。</dd><dt>为什么这样取舍</dt><dd>换一个窗口也能无缝接上：新对话里直接问作业，要求、截止日期和结构都在。代价是多一层整理成本，换来的是上下文不爆、细节不丢。</dd></dl>
+        <div class="stage">
+          <div class="phone sm"><div class="screen">
+            <video src="media/d1-memory.mp4" poster="media/d1-memory.jpg" autoplay muted loop playsinline preload="metadata" aria-label="在新对话中提问作业要求，系统从记忆库调出完整信息"></video>
+          </div></div>
+          <div class="cap">新对话 · 记忆照常调用</div>
+        </div>
+      </li>
+      <li class="demo">
+        <dl><dt>决策</dt><dd><strong>随口说，自动成体系。</strong>日常聊天里顺口提到的信息，由 AI 按话题自动归档。</dd><dt>为什么这样取舍</dt><dd>用户不会为了「管理」专门去填表。把录入成本降到零，之后提到相关话题就能直接调出完整上下文，不用重复交代。例如饮食模块的冰箱清单：问一句「还有什么可以吃」，就能按现有食材给出菜谱。</dd></dl>
+        <div class="stage">
+          <div class="phone sm"><div class="screen">
+            <video src="media/d2-kitchen.mp4" poster="media/d2-kitchen.jpg" autoplay muted loop playsinline preload="metadata" aria-label="询问还有什么可以吃，系统读取冰箱清单并给出菜谱"></video>
+          </div></div>
+          <div class="cap">饮食模块 · 冰箱清单与菜谱</div>
+        </div>
+      </li>
+      <li class="demo">
+        <dl><dt>决策</dt><dd><strong>从「等我问」到「主动提醒」。</strong>定时唤醒，检查待办与截止日期，手机与手表同步提醒。</dd><dt>为什么这样取舍</dt><dd>截止日期最怕的是忘了问。让系统自己醒来检查，才算真正的管理；同时设了免打扰规则，正在使用时不插话，避免提醒变成打扰。</dd></dl>
+        <div class="stage">
+          <div class="phone sm"><div class="screen">
+            <video src="media/d3-remind.mp4" poster="media/d3-remind.jpg" autoplay muted loop playsinline preload="metadata" aria-label="系统主动发出截止日期提醒，手表同步震动"></video>
+          </div></div>
+          <div class="cap">主动提醒 · 手机与手表同步</div>
+        </div>
+      </li>
+      <li class="demo wide">
+        <dl><dt>决策</dt><dd><strong>按任务难度分配模型。</strong>复杂任务交给强模型，识图、整理、归档交给本地小模型。</dd><dt>为什么这样取舍</dt><dd>每天高频使用，全部走强模型成本不可持续，全部走小模型效果又不够。按难度分流，在效果与成本之间取平衡；两条路径的结果都写回同一个记忆库。</dd></dl>
+        <div class="stage">
+          <figure class="flowfig" role="img" aria-label="工作流：用户请求经过难度判断，分给强模型或本地小模型，结果写入记忆库，再输出回复或提醒">
+            <svg viewBox="0 0 330 412" aria-hidden="true">
+              <path class="e" d="M160 48V78"/><path class="e" d="M130 116C130 140 82 132 82 158"/><path class="e" d="M190 116C190 140 238 132 238 158"/>
+              <path class="e" d="M82 220C82 248 130 240 130 268"/><path class="e" d="M238 220C238 248 190 240 190 268"/><path class="e" d="M160 330V362"/>
+              <path class="e back" d="M220 381H322V29H220"/>
+              <path class="hot" style="--s:.6" pathLength="1" d="M160 48V78"/>
+              <path class="hot" style="--s:1.9" pathLength="1" d="M130 116C130 140 82 132 82 158"/><path class="hot" style="--s:1.9" pathLength="1" d="M190 116C190 140 238 132 238 158"/>
+              <path class="hot" style="--s:3.4" pathLength="1" d="M82 220C82 248 130 240 130 268"/><path class="hot" style="--s:3.4" pathLength="1" d="M238 220C238 248 190 240 190 268"/>
+              <path class="hot" style="--s:4.9" pathLength="1" d="M160 330V362"/>
+              <path class="hot" style="--s:6.2" pathLength="1" d="M220 381H322V29H220"/>
+              <text class="tag" x="92" y="142" text-anchor="end">复杂</text><text class="tag" x="229" y="142">轻量</text>
+              <g class="n"><rect x="100" y="10" width="120" height="38"/><rect class="lit" style="--s:0" x="100" y="10" width="120" height="38"/><text x="160" y="34">用户请求</text></g>
+              <g class="n"><rect x="100" y="78" width="120" height="38" rx="19"/><rect class="lit" style="--s:1.2" x="100" y="78" width="120" height="38" rx="19"/><text x="160" y="102">难度判断</text></g>
+              <g class="n"><rect x="12" y="158" width="140" height="62"/><rect class="lit" style="--s:2.6" x="12" y="158" width="140" height="62"/><text x="82" y="184">强模型</text><text class="s" x="82" y="205">复杂推理 / 写作 / 编程</text></g>
+              <g class="n"><rect x="168" y="158" width="140" height="62"/><rect class="lit" style="--s:2.6" x="168" y="158" width="140" height="62"/><text x="238" y="184">本地小模型</text><text class="s" x="238" y="205">识图 / 整理 / 归档</text></g>
+              <g class="n"><rect x="30" y="268" width="260" height="62"/><rect class="lit" style="--s:4.1" x="30" y="268" width="260" height="62"/><text x="160" y="294">记忆库</text><text class="s" x="160" y="315">原文 · 提炼记忆 · 每日流水 · 话题</text></g>
+              <g class="n"><rect x="100" y="362" width="120" height="38"/><rect class="lit" style="--s:5.5" x="100" y="362" width="120" height="38"/><text x="160" y="386">回复 / 提醒</text></g>
+            </svg>
+          </figure>
+          <div class="cap">任务分流 · 工作流示意</div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="card" style="--i:6">
+    <div class="eyebrow"><span>04</span><em>Results &amp; Iteration</em></div>
+    <h2>结果与迭代</h2>
+    <div class="stats">
+      <div><b>1.5<small>个月</small></b><span>每日真实使用</span></div>
+      <div><b>81<small>项</small></b><span>需求拆解 · 任务看板</span></div>
+      <div><b>6<small>大</small></b><span>功能模块</span></div>
+      <div><b>3<small>端</small></b><span>手机 · 手表 · 网页</span></div>
+    </div>
+    <dl class="rows">
+      <dt>迭代</dt><dd>用日常使用反馈持续校准 AI 的行为路径，让它做事更高效、更贴合个人习惯。例如：改动前先完整确认需求，再一次性改完，避免来回返工。每一次校准都沉淀为系统规则。</dd>
+    </dl>
+    <div class="note" style="margin-top:22px">项目持续迭代中 · 尚未正式对外上线</div>
+  </section>
+
+  <footer class="foot" style="--i:7">
+    <a href="../index.html#w=0">← 回到 LUNA</a>
+    <span>№ 01 / 04</span>
+  </footer>
+</main>
+<div class="vignette"></div>
+<div class="grain"></div>
+<script>
+/* 只播放视口内的演示，省电；不支持时保持 autoplay */
+(function(){
+  if (!("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target; if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function(){}); } else v.pause(); }); }, { threshold: .15 });
+  document.querySelectorAll("video").forEach(function(v){ io.observe(v); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+/* LUNA · AI 剧本杀 case 页专用（在 case.css 之后加载；不改共用样式） */
+.jbs-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px;margin:26px auto 0;align-items:start}
+.jbs-duo .stage{margin-top:0;min-width:0}
+.jbs-duo .phone{width:100%;max-width:230px;padding:6px;border-radius:26px}
+.jbs-duo .phone::before{display:none}
+.jbs-duo .phone .screen{border-radius:20px;aspect-ratio:332/720;background:#0e0d10}
+.jbs-duo .phone video{display:block;width:100%;height:100%;object-fit:cover}
+.jbs-duo .cap{margin-top:12px;font-size:9.5px;letter-spacing:.2em;padding-left:.2em;line-height:1.9}
+.jbs-note{margin-top:18px;text-align:center;font-size:10px;letter-spacing:.3em;padding-left:.3em;line-height:2;color:var(--dim)}
+
+.jbs-sub{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);font-size:10px;letter-spacing:.4em;color:var(--dim)}
+.jbs-pair{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:12px;background:var(--line);border:1px solid var(--line)}
+.jbs-pair div{padding:14px 12px 15px;background:rgba(6,9,16,.82)}
+.jbs-pair b{display:block;font-family:var(--serif);font-weight:400;font-size:14px;letter-spacing:.2em;color:#f1f5fc}
+.jbs-pair span{display:block;margin-top:6px;font-size:11.5px;line-height:1.85;letter-spacing:.06em;color:var(--mist)}
+
+.jbs-toc{margin:20px auto 0;max-width:340px;text-align:center}
+.jbs-toc img{display:block;width:100%;height:auto;border:1px solid var(--line);box-shadow:0 0 46px rgba(120,160,255,.12)}
+.jbs-toc figcaption{margin-top:12px;font-size:10px;letter-spacing:.4em;padding-left:.4em;color:var(--dim)}
+@media (min-width:700px){
+  .jbs-duo{gap:36px}
+  .jbs-ext{display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:start}
+  .jbs-ext .jbs-toc{margin-top:14px}
+}

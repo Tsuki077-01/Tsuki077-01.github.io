@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>红蛋 · LUNA</title>
+<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="hd.css">
+</head>
+<body>
+<main class="page">
+  <header class="bar" style="--i:0">
+    <a class="mark" href="../index.html#w=3">LUNA<span>Portfolio</span></a>
+    <div class="no"><i>№ 04 / 04</i><br>CASE STUDY</div>
+  </header>
+
+  <section class="hero" style="--i:1">
+    <svg class="glyph" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="rgba(150,172,214,.16)"/><path d="M32,6A26,26 0 0 0 32,58A8.03,26 0 0 1 32,6Z" fill="#eef3fc"/><circle cx="32" cy="32" r="26" fill="none" stroke="rgba(214,228,255,.55)" stroke-width="1"/></svg>
+    <div class="phase">№ 04 / 04 · <em>下弦月</em></div>
+    <h1>红蛋</h1>
+    <div class="meta">AI 桌面宠物 · 个人项目 · 2026</div>
+    <div class="rule"></div>
+  </section>
+
+  <section class="stage" style="--i:2">
+    <div class="hd-stage">
+      <figure><div class="mac"><div class="lid"><video src="media/hongdan-A-idle.mp4" poster="media/hongdan-A-idle.jpg" autoplay muted loop playsinline preload="metadata"></video></div><div class="base"></div></div><figcaption class="cap">待机 · 眼神跟随 · 点击互动</figcaption></figure>
+      <figure><div class="mac"><div class="lid"><video src="media/hongdan-B-chat.mp4" poster="media/hongdan-B-chat.jpg" autoplay muted loop playsinline preload="metadata"></video></div><div class="base"></div></div><figcaption class="cap">随手说一句 · 小窗聊天</figcaption></figure>
+    </div>
+    <div class="hd-note">界面演示 · 对话为示例内容</div>
+  </section>
+
+  <section class="card" style="--i:3">
+    <div class="eyebrow"><span>01</span><em>Users &amp; Problem</em></div>
+    <h2>目标用户与核心问题</h2>
+        <dl class="rows">
+      <dt>目标用户</dt><dd>整天对着电脑学习、工作，又习惯随时跟 AI 交代事情的人。</dd>
+      <dt>核心问题</dt><dd>想跟 AI 说一句话，要先登录、开窗口、切页面——操作成本比这句话本身还高，很多随口的想法就这样没被记下来。</dd>
+    </dl>
+  </section>
+
+  <section class="card" style="--i:4">
+    <div class="eyebrow"><span>02</span><em>Role &amp; Scope</em></div>
+    <h2>我的角色与边界</h2>
+    <dl class="rows">
+      <dt>我的角色</dt><dd>独立负责——从一个好玩的点子出发，定义它的定位与功能边界，设计交互与消息流转，借助 AI 编程工具实现并日常使用。</dd>
+      <dt>边界</dt><dd>红蛋定位为轻量入口与陪伴：日常闲聊由它自己接住，只有有意义的信息才同步进 Artemis；复杂任务仍交给主系统。</dd>
+    </dl>
+  </section>
+
+  <section class="card" style="--i:5">
+    <div class="eyebrow"><span>03</span><em>Decisions &amp; Trade-offs</em></div>
+    <h2>关键决策与取舍</h2>
+        <ol class="decisions">
+      <li><dl><dt>决策</dt><dd>把入口做到最轻、且不打扰：开机自启、常驻屏幕底部；透明窗口，蛋以外的区域鼠标可以点穿，不占 Dock、不抢当前应用焦点。</dd><dt>为什么这样取舍</dt><dd>记录类需求的瓶颈不在功能，而在「懒得打开」；但常驻桌面的东西一旦挡操作就会被关掉，所以「随手可及」和「不碍事」要同时成立。</dd></dl></li>
+      <li><dl><dt>决策</dt><dd>给它性格，而不只是一个输入框：会自己滚动、眨眼、眼神跟着鼠标；被拎起来会害怕，右键能「揍」，连揍三下 K.O.，挨多了会哭；还会举起相机帮忙截图。</dd><dt>为什么这样取舍</dt><dd>用情绪化的小互动换取每天主动点开的理由——陪伴感本身就是留存；动作和声音都用原生代码与实时合成实现，保持轻量。</dd></dl></li>
+      <li><dl><dt>决策</dt><dd>选择性同步：日常闲聊留在红蛋这里，只有有意义的信息才写成信件和日程流水，同步给主系统。</dd><dt>为什么这样取舍</dt><dd>全量转发会让主系统的记录被噪声淹没；先在入口侧做一次筛选，主系统拿到的才是值得长期记住的东西。</dd></dl></li>
+      <li><dl><dt>决策</dt><dd>按角色分配权限：与 Artemis 共用记忆库，但红蛋只读得到技术记录、近七天的日常记录、事实与待办，私人内容对它不可见；模型密钥加密后只存在本机。</dd><dt>为什么这样取舍</dt><dd>多个 AI 共享数据时，「谁能看什么」要先于「能做什么」来设计；权限按最小够用给，既能协作，又守住隐私边界。</dd></dl></li>
+    </ol>
+  </section>
+
+  <section class="card" style="--i:6">
+    <div class="eyebrow"><span>04</span><em>Results &amp; Validation</em></div>
+    <h2>结果与验证</h2>
+    <p>红蛋验证了「随手说一句」是真实而高频的需求：想到就说，比专门打开应用记录轻松得多；而选择性同步让它在不增加主系统负担的前提下，成为一个有温度的补充入口。</p>
+    <p>验证之后，这个能力被吸收进主产品——手机端与手表把「随手说一句」做得更顺手，主入口随之迁移，红蛋保留为桌面上的陪伴与补充入口。知道什么时候该加码、什么时候该收，是这个项目最大的收获。</p>
+  </section>
+
+
+  <footer class="foot" style="--i:7">
+    <a href="../index.html#w=3">← 回到 LUNA</a>
+    <span>№ 04 / 04</span>
+  </footer>
+</main>
+<div class="vignette"></div>
+<div class="grain"></div>
+</body>
+</html>

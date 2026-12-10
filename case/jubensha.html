@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 剧本杀 · LUNA</title>
+<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="jbs.css">
+</head>
+<body>
+<main class="page">
+  <header class="bar" style="--i:0">
+    <a class="mark" href="../index.html#w=1">LUNA<span>Portfolio</span></a>
+    <div class="no"><i>№ 02 / 04</i><br>CASE STUDY</div>
+  </header>
+
+  <section class="hero" style="--i:1">
+    <svg class="glyph" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="rgba(150,172,214,.16)"/><path d="M32,6A26,26 0 0 1 32,58A21.03,26 0 0 1 32,6Z" fill="#eef3fc"/><circle cx="32" cy="32" r="26" fill="none" stroke="rgba(214,228,255,.55)" stroke-width="1"/></svg>
+    <div class="phase">№ 02 / 04 · <em>盈凸月</em></div>
+    <h1>AI 剧本杀</h1>
+    <div class="meta">AI 主持 · 线上剧本杀 · 个人项目 · 2026</div>
+    <div class="rule"></div>
+  </section>
+
+  <section style="--i:2">
+    <div class="jbs-duo">
+      <div class="stage">
+        <div class="phone"><div class="screen">
+          <video src="media/jbs-lobby.mp4" poster="media/jbs-lobby.jpg" autoplay muted loop playsinline preload="metadata" aria-label="演示：从书架选本、开局、AI 主持人开场，到翻角色卡、选角色，剩余角色由 AI 扮演"></video>
+        </div></div>
+        <div class="cap">选本 · 开局 · 选角色</div>
+      </div>
+      <div class="stage">
+        <div class="phone"><div class="screen">
+          <video src="media/jbs-play.mp4" poster="media/jbs-play.jpg" autoplay muted loop playsinline preload="metadata" aria-label="演示：对局中 @ 点名 AI 角色提问、查看第二幕解锁的线索、自由交流倒计时、投票与结果公布"></video>
+        </div></div>
+        <div class="cap">对局 · NPC · 线索 · 投票</div>
+      </div>
+    </div>
+    <div class="jbs-note">界面演示 · 剧情为示例内容</div>
+  </section>
+
+  <section class="card" style="--i:3">
+    <div class="eyebrow"><span>01</span><em>Users &amp; Problem</em></div>
+    <h2>目标用户与核心问题</h2>
+    <p class="lede">想玩剧本杀，最难的不是推理，是凑齐一车人。</p>
+    <dl class="rows">
+      <dt>目标用户</dt><dd>留学在外、喜欢剧本杀的玩家，以及想和他们一起玩的朋友。</dd>
+      <dt>核心问题</dt><dd>线下很难凑齐一车人；线上和国内玩家隔着时差，约一局同样困难。少一个主持人、缺两三个角色，这一局就开不起来。</dd>
+      <dt>解法</dt><dd>一个能和朋友<strong>随时线上开局</strong>的剧本杀小工具：AI 补位当主持人，缺的角色也由 AI 来演，<strong>两个人也能开一整桌</strong>。</dd>
+    </dl>
+    <div class="flow"><span>选本</span><i>→</i><span>AI 主持人开场</span><i>→</i><span>选角色 · AI 补位</span><i>→</i><span>分幕推进</span><i>→</i><span>投票 · 复盘</span></div>
+  </section>
+
+  <section class="card" style="--i:4">
+    <div class="eyebrow"><span>02</span><em>Role &amp; Scope</em></div>
+    <h2>我的角色与边界</h2>
+    <dl class="rows">
+      <dt>我的角色</dt><dd>独立负责：玩法与规则设计、需求拆解、主持人与 NPC 的行为规则（提示词）设计、测试与迭代。</dd>
+      <dt>边界</dt><dd>借助 AI 编程工具实现，部署在云服务器上，和朋友实际开局使用。我负责定义「它应该怎么表现」，并在真实对局里验证它是否做到。</dd>
+    </dl>
+  </section>
+
+  <section class="card" style="--i:5">
+    <div class="eyebrow"><span>03</span><em>Decisions &amp; Trade-offs</em></div>
+    <h2>关键决策与取舍</h2>
+    <ol class="decisions">
+      <li><dl><dt>决策</dt><dd><strong>按「幕」解锁的信息隔离。</strong>每位玩家和 NPC 只看得到自己本子里已解锁的幕，图片同样按幕和归属鉴权。</dd><dt>为什么这样取舍</dt><dd>信息差是剧本杀公平性的根基，多看到一页，这一局就不成立了。所以隔离放在系统层，而不是交给 AI 自觉：主持人看得到全局，但规则要求它不提前；NPC 则根本拿不到未解锁的内容。</dd></dl></li>
+      <li><dl><dt>决策</dt><dd><strong>主持人绝不给答案。</strong>只否定、指出逻辑漏洞或反问；玩家主动点「请主持人带推」才帮忙梳理线索，且仍不直接说出凶手。</dd><dt>为什么这样取舍</dt><dd>AI 天然倾向于「有问必答」，在这里恰恰是缺陷。在「帮玩家」和「剧透」之间，我选择把求助的开关交给玩家：卡住时有人拉一把，但推理的乐趣留在自己手里。</dd></dl></li>
+      <li><dl><dt>决策</dt><dd><strong>NPC 两种演法，开局由玩家选。</strong></dd><dt>为什么这样取舍</dt><dd>人少时想要热闹，想当主角时又怕被 AI 抢戏。一种演法无法同时满足，于是拆成两种，各用一套行为规则。</dd></dl>
+        <div class="jbs-pair">
+          <div><b>沉浸式</b><span>完整入戏：会争论、会撒谎、会怀疑别人。</span></div>
+          <div><b>补位式</b><span>只在被问到时说出本子里的信息，不抢戏。</span></div>
+        </div></li>
+      <li><dl><dt>决策</dt><dd><strong>主持人记忆「固定 + 滚动」。</strong>主持人手册（真相与流程）全文常驻、永不压缩；玩家的对局记录滚动压缩成前情提要。</dd><dt>为什么这样取舍</dt><dd>一局往往要聊很久。全部保留，上下文成本失控；全部压缩，主持人可能记错真相。把「不能错的」和「可以概括的」分开处理，长局也不会忘记真相，同时控制住成本。</dd></dl></li>
+    </ol>
+    <div class="jbs-sub">也做了</div>
+    <ul class="chips"><li>计时与延时</li><li>角色私聊</li><li>@ 点名必答</li><li>私下投票</li><li>分幕翻阅本子</li><li>线索卡</li><li>剧本上传自动检查</li></ul>
+  </section>
+
+  <section class="card" style="--i:6">
+    <div class="eyebrow"><span>04</span><em>Results</em></div>
+    <h2>结果</h2>
+    <dl class="rows">
+      <dt>上线</dt><dd>已部署，并和朋友实际线上开局；真人不足时由 AI NPC 补位，主持人全程由 AI 担任。</dd>
+      <dt>验证</dt><dd>信息隔离逐条路径做过测试：未解锁的幕，在本子、线索图片、NPC 与前情提要中都不会泄露。</dd>
+      <dt>迭代</dt><dd>按实际对局的反馈持续迭代规则，例如 @ 点名必答、沉浸式 NPC 主动接话。</dd>
+    </dl>
+  </section>
+
+  <section class="card" style="--i:7">
+    <div class="eyebrow"><span>05</span><em>Extension · Not Me</em></div>
+    <h2>场景延伸 · Not Me</h2>
+    <div class="jbs-ext">
+      <div>
+        <p>基于这个项目的经验，为朋友公司面向东南亚的社交 App 设计语音房内的轻量推理玩法 <strong>Not Me</strong>，并独立撰写需求文档。</p>
+        <p>针对语音房这一核心营收场景，把两小时的剧本杀压缩成二十分钟的社交玩法；局内不依赖 AI，由 AI 离线生产和初筛案件，再经人工评级与小流量实测。</p>
+        <p>文档覆盖玩法规则、内容生产与分发、数据指标、商业化与 MVP 范围。</p>
+      </div>
+      <figure class="jbs-toc">
+        <img src="img/notme-toc.png" width="780" height="1408" alt="Not Me 需求文档目录：背景与目标、玩法、角色身份规则与胜负、系统流程与问题菜单、案件库、房间内交互、分区与语言、商业化、数据指标、MVP 范围与后续、需要注意" loading="lazy">
+        <figcaption>需求文档目录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer class="foot" style="--i:8">
+    <a href="../index.html#w=1">← 回到 LUNA</a>
+    <span>№ 02 / 04</span>
+  </footer>
+</main>
+<div class="vignette"></div>
+<div class="grain"></div>
+<script>
+/* 进入视口才播放，离开暂停；不支持自动播放时保留封面 */
+(function(){
+  var vs=document.querySelectorAll("video");
+  if(!("IntersectionObserver" in window)){return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){var p=e.target.play();if(p&&p.catch){p.catch(function(){});}}else{e.target.pause();}
+  });},{threshold:.25});
+  vs.forEach(function(v){io.observe(v);});
+})();
+</script>
+</body>
+</html>

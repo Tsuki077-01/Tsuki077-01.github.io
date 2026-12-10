@@ -517,11 +517,17 @@ const diaAngle=THETA<0?Math.PI*.86:Math.PI*.14;
 coronaMat.uniforms.uDA.value=diaAngle;
 
 function layout(){
-  const w=innerWidth,h=innerHeight;aspect=w/h;
+  const c=renderer.domElement;
+  const w=c.clientWidth||innerWidth,h=c.clientHeight||innerHeight;aspect=w/h;
   renderer.setSize(w,h,false);camera.aspect=aspect;camera.updateProjectionMatrix();
   hw=Math.tan(THREE.MathUtils.degToRad(20))*11*aspect;
 }
 addEventListener('resize',layout);layout();
+/* 手机浏览器地址栏伸缩时不一定触发 resize：多听几处，并按画布实际尺寸再补算 */
+if(window.visualViewport)visualViewport.addEventListener('resize',layout);
+addEventListener('orientationchange',()=>setTimeout(layout,300));
+addEventListener('pageshow',layout);addEventListener('load',()=>{layout();setTimeout(layout,500);setTimeout(layout,1500);});
+if(window.ResizeObserver)new ResizeObserver(layout).observe(renderer.domElement);
 
 function mainPose(){
   if(aspect>1.15)return{x:-hw*0.4,y:.55,s:.9};
